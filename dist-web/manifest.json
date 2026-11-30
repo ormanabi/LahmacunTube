@@ -1,0 +1,21 @@
+{
+  "name": "LahmacunTube",
+  "short_name": "LahmacunTube",
+  "description": "Çıtır videolar, Snips kısa klipler ve topluluk odaklı video platformu.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#181818",
+  "theme_color": "#d9480f",
+  "icons": [
+    {
+      "src": "./lahmacun-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./lahmacun-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
